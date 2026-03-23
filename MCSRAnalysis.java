@@ -8,7 +8,7 @@ public class MCSRAnalysis {
 
 	    // just top 10, can change later
             MCSRApi api = new MCSRApi();
-            int topN = 10;
+            int topN = 50;
 
             System.out.println("Fetching leaderboard...");
             String leaderboardJson = api.getLeaderboard(topN);
